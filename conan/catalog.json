@@ -1,0 +1,32 @@
+{
+  "section": "detective_conan",
+  "title": "المحقق كونان",
+  "version": 1,
+  "items": [
+    {
+      "id": "conan-movie-13-test",
+      "title": "المحقق كونان: الفيلم 13 - مطاردة الغراب",
+      "type": "movie",
+      "url": "https://streamtg.org/stream/6b308a686e31db4fccf17be9",
+      "test_only": true,
+      "verification_status": "not_tested"
+    },
+    {
+      "id": "conan-episode-1208-test",
+      "title": "المحقق كونان: الحلقة 1208 - لغز الإنسان القديم",
+      "type": "episode",
+      "episode_number": 1208,
+      "url": "https://streamtg.org/stream/6b31243e6e31db4fccf17d2a",
+      "test_only": true,
+      "verification_status": "not_tested"
+    },
+    {
+      "id": "conan-deep-sea-treasure-test",
+      "title": "كنز في أعماق البحار",
+      "type": "unclassified",
+      "url": "https://streamtg.org/stream/6b31bdc8721610f19cb081e1",
+      "test_only": true,
+      "verification_status": "not_tested"
+    }
+  ]
+}
