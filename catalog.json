@@ -27,12 +27,6 @@
       "path": "libraries/quran-learning.json"
     },
     {
-      "id": "qiraat-mumtaza",
-      "title": "قراءات مميزه",
-      "type": "quran",
-      "path": "libraries/qiraat-mumtaza.json"
-    },
-    {
       "id": "channels",
       "title": "القنوات الفضائية",
       "type": "channels",
