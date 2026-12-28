@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "quran-learning",
+  "title": "تعليم القرآن الكريم",
+  "type": "quran",
+  "description": "مكتبة فيديوهات تعليمية موثوقة. أضيفت مادة تعريفية رسمية أولاً، وتُضاف الدروس التعليمية بعد التحقق من مصدرها وروابطها.",
+  "source": "مقرأة الحرمين الشريفين",
+  "sourceUrl": "https://maqraa.prh.gov.sa/ar",
+  "items": [
+    {
+      "id": "maqraa-intro",
+      "title": "التعريف بمقرأة الحرمين الشريفين",
+      "type": "quran",
+      "poster": "https://img.youtube.com/vi/SEOKFxONcjQ/hqdefault.jpg",
+      "description": "فيديو تعريفي رسمي بمشروع مقرأة الحرمين الشريفين لتعليم القرآن عن بُعد.",
+      "episodes": [
+        {
+          "id": "maqraa-intro-video",
+          "number": 1,
+          "title": "الفيديو التعريفي",
+          "url": "https://www.youtube.com/watch?v=SEOKFxONcjQ",
+          "thumbnail": "https://img.youtube.com/vi/SEOKFxONcjQ/hqdefault.jpg"
+        }
+      ]
+    }
+  ]
+}
