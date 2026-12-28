@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "quran",
+  "title": "القرآن الكريم",
+  "type": "quran",
+  "reciters": [
+    {
+      "id": "abdul-basit-abd-us-samad",
+      "name": "عبد الباسط عبد الصمد",
+      "items": []
+    },
+    {
+      "id": "ahmed-al-shafei",
+      "name": "أحمد الشافعي",
+      "items": []
+    }
+  ]
+}
