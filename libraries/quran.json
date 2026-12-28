@@ -614,190 +614,197 @@
         },
         {
           "id": "087",
-          "title": "الغاشية",
+          "title": "الأعلى",
           "number": 87,
           "type": "audio",
           "streamUrl": "https://media.way2quran.com/ahmed-al-shafi%27i/hafs-an-asim/087.mp3"
         },
         {
           "id": "088",
-          "title": "الفجر",
+          "title": "الغاشية",
           "number": 88,
+          "type": "audio",
+          "streamUrl": "https://media.way2quran.com/ahmed-al-shafi%27i/hafs-an-asim/087.mp3"
+        },
+        {
+          "id": "089",
+          "title": "الفجر",
+          "number": 89,
           "type": "audio",
           "streamUrl": "https://media.way2quran.com/ahmed-al-shafi%27i/hafs-an-asim/088.mp3"
         },
         {
-          "id": "089",
+          "id": "090",
           "title": "البلد",
-          "number": 89,
+          "number": 90,
           "type": "audio",
           "streamUrl": "https://media.way2quran.com/ahmed-al-shafi%27i/hafs-an-asim/089.mp3"
         },
         {
-          "id": "090",
+          "id": "091",
           "title": "الشمس",
-          "number": 90,
+          "number": 91,
           "type": "audio",
           "streamUrl": "https://media.way2quran.com/ahmed-al-shafi%27i/hafs-an-asim/090.mp3"
         },
         {
-          "id": "091",
+          "id": "092",
           "title": "الليل",
-          "number": 91,
+          "number": 92,
           "type": "audio",
           "streamUrl": "https://media.way2quran.com/ahmed-al-shafi%27i/hafs-an-asim/091.mp3"
         },
         {
-          "id": "092",
+          "id": "093",
           "title": "الضحى",
-          "number": 92,
+          "number": 93,
           "type": "audio",
           "streamUrl": "https://media.way2quran.com/ahmed-al-shafi%27i/hafs-an-asim/092.mp3"
         },
         {
-          "id": "093",
+          "id": "094",
           "title": "الشرح",
-          "number": 93,
+          "number": 94,
           "type": "audio",
           "streamUrl": "https://media.way2quran.com/ahmed-al-shafi%27i/hafs-an-asim/093.mp3"
         },
         {
-          "id": "094",
+          "id": "095",
           "title": "التين",
-          "number": 94,
+          "number": 95,
           "type": "audio",
           "streamUrl": "https://media.way2quran.com/ahmed-al-shafi%27i/hafs-an-asim/094.mp3"
         },
         {
-          "id": "095",
+          "id": "096",
           "title": "العلق",
-          "number": 95,
+          "number": 96,
           "type": "audio",
           "streamUrl": "https://media.way2quran.com/ahmed-al-shafi%27i/hafs-an-asim/095.mp3"
         },
         {
-          "id": "096",
+          "id": "097",
           "title": "القدر",
-          "number": 96,
+          "number": 97,
           "type": "audio",
           "streamUrl": "https://media.way2quran.com/ahmed-al-shafi%27i/hafs-an-asim/096.mp3"
         },
         {
-          "id": "097",
+          "id": "098",
           "title": "البينة",
-          "number": 97,
+          "number": 98,
           "type": "audio",
           "streamUrl": "https://media.way2quran.com/ahmed-al-shafi%27i/hafs-an-asim/097.mp3"
         },
         {
-          "id": "098",
+          "id": "099",
           "title": "الزلزلة",
-          "number": 98,
+          "number": 99,
           "type": "audio",
           "streamUrl": "https://media.way2quran.com/ahmed-al-shafi%27i/hafs-an-asim/098.mp3"
         },
         {
-          "id": "099",
+          "id": "100",
           "title": "العاديات",
-          "number": 99,
+          "number": 100,
           "type": "audio",
           "streamUrl": "https://media.way2quran.com/ahmed-al-shafi%27i/hafs-an-asim/099.mp3"
         },
         {
-          "id": "100",
+          "id": "101",
           "title": "القارعة",
-          "number": 100,
+          "number": 101,
           "type": "audio",
           "streamUrl": "https://media.way2quran.com/ahmed-al-shafi%27i/hafs-an-asim/100.mp3"
         },
         {
-          "id": "101",
+          "id": "102",
           "title": "التكاثر",
-          "number": 101,
+          "number": 102,
           "type": "audio",
           "streamUrl": "https://media.way2quran.com/ahmed-al-shafi%27i/hafs-an-asim/101.mp3"
         },
         {
-          "id": "102",
+          "id": "103",
           "title": "العصر",
-          "number": 102,
+          "number": 103,
           "type": "audio",
           "streamUrl": "https://media.way2quran.com/ahmed-al-shafi%27i/hafs-an-asim/102.mp3"
         },
         {
-          "id": "103",
+          "id": "104",
           "title": "الهمزة",
-          "number": 103,
+          "number": 104,
           "type": "audio",
           "streamUrl": "https://media.way2quran.com/ahmed-al-shafi%27i/hafs-an-asim/103.mp3"
         },
         {
-          "id": "104",
+          "id": "105",
           "title": "الفيل",
-          "number": 104,
+          "number": 105,
           "type": "audio",
           "streamUrl": "https://media.way2quran.com/ahmed-al-shafi%27i/hafs-an-asim/104.mp3"
         },
         {
-          "id": "105",
+          "id": "106",
           "title": "قريش",
-          "number": 105,
+          "number": 106,
           "type": "audio",
           "streamUrl": "https://media.way2quran.com/ahmed-al-shafi%27i/hafs-an-asim/105.mp3"
         },
         {
-          "id": "106",
+          "id": "107",
           "title": "الماعون",
-          "number": 106,
+          "number": 107,
           "type": "audio",
           "streamUrl": "https://media.way2quran.com/ahmed-al-shafi%27i/hafs-an-asim/106.mp3"
         },
         {
-          "id": "107",
+          "id": "108",
           "title": "الكوثر",
-          "number": 107,
+          "number": 108,
           "type": "audio",
           "streamUrl": "https://media.way2quran.com/ahmed-al-shafi%27i/hafs-an-asim/107.mp3"
         },
         {
-          "id": "108",
+          "id": "109",
           "title": "الكافرون",
-          "number": 108,
+          "number": 109,
           "type": "audio",
           "streamUrl": "https://media.way2quran.com/ahmed-al-shafi%27i/hafs-an-asim/108.mp3"
         },
         {
-          "id": "109",
+          "id": "110",
           "title": "النصر",
-          "number": 109,
+          "number": 110,
           "type": "audio",
           "streamUrl": "https://media.way2quran.com/ahmed-al-shafi%27i/hafs-an-asim/109.mp3"
         },
         {
-          "id": "110",
+          "id": "111",
           "title": "المسد",
-          "number": 110,
+          "number": 111,
           "type": "audio",
           "streamUrl": "https://media.way2quran.com/ahmed-al-shafi%27i/hafs-an-asim/110.mp3"
         },
         {
-          "id": "111",
+          "id": "112",
           "title": "الإخلاص",
-          "number": 111,
+          "number": 112,
           "type": "audio",
           "streamUrl": "https://media.way2quran.com/ahmed-al-shafi%27i/hafs-an-asim/111.mp3"
         },
         {
-          "id": "112",
+          "id": "113",
           "title": "الفلق",
-          "number": 112,
+          "number": 113,
           "type": "audio",
           "streamUrl": "https://media.way2quran.com/ahmed-al-shafi%27i/hafs-an-asim/112.mp3"
         },
         {
-          "id": "113",
+          "id": "114",
           "title": "الناس",
-          "number": 113,
+          "number": 114,
           "type": "audio",
           "streamUrl": "https://media.way2quran.com/ahmed-al-shafi%27i/hafs-an-asim/113.mp3"
         }
@@ -1414,190 +1421,197 @@
         },
         {
           "id": "087",
-          "title": "الغاشية",
+          "title": "الأعلى",
           "number": 87,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-ali-alhuthaifi-murattal/087.mp3"
         },
         {
           "id": "088",
-          "title": "الفجر",
+          "title": "الغاشية",
           "number": 88,
+          "type": "audio",
+          "streamUrl": "https://archive.org/download/quran-ali-alhuthaifi-murattal/087.mp3"
+        },
+        {
+          "id": "089",
+          "title": "الفجر",
+          "number": 89,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-ali-alhuthaifi-murattal/088.mp3"
         },
         {
-          "id": "089",
+          "id": "090",
           "title": "البلد",
-          "number": 89,
+          "number": 90,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-ali-alhuthaifi-murattal/089.mp3"
         },
         {
-          "id": "090",
+          "id": "091",
           "title": "الشمس",
-          "number": 90,
+          "number": 91,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-ali-alhuthaifi-murattal/090.mp3"
         },
         {
-          "id": "091",
+          "id": "092",
           "title": "الليل",
-          "number": 91,
+          "number": 92,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-ali-alhuthaifi-murattal/091.mp3"
         },
         {
-          "id": "092",
+          "id": "093",
           "title": "الضحى",
-          "number": 92,
+          "number": 93,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-ali-alhuthaifi-murattal/092.mp3"
         },
         {
-          "id": "093",
+          "id": "094",
           "title": "الشرح",
-          "number": 93,
+          "number": 94,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-ali-alhuthaifi-murattal/093.mp3"
         },
         {
-          "id": "094",
+          "id": "095",
           "title": "التين",
-          "number": 94,
+          "number": 95,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-ali-alhuthaifi-murattal/094.mp3"
         },
         {
-          "id": "095",
+          "id": "096",
           "title": "العلق",
-          "number": 95,
+          "number": 96,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-ali-alhuthaifi-murattal/095.mp3"
         },
         {
-          "id": "096",
+          "id": "097",
           "title": "القدر",
-          "number": 96,
+          "number": 97,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-ali-alhuthaifi-murattal/096.mp3"
         },
         {
-          "id": "097",
+          "id": "098",
           "title": "البينة",
-          "number": 97,
+          "number": 98,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-ali-alhuthaifi-murattal/097.mp3"
         },
         {
-          "id": "098",
+          "id": "099",
           "title": "الزلزلة",
-          "number": 98,
+          "number": 99,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-ali-alhuthaifi-murattal/098.mp3"
         },
         {
-          "id": "099",
+          "id": "100",
           "title": "العاديات",
-          "number": 99,
+          "number": 100,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-ali-alhuthaifi-murattal/099.mp3"
         },
         {
-          "id": "100",
+          "id": "101",
           "title": "القارعة",
-          "number": 100,
+          "number": 101,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-ali-alhuthaifi-murattal/100.mp3"
         },
         {
-          "id": "101",
+          "id": "102",
           "title": "التكاثر",
-          "number": 101,
+          "number": 102,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-ali-alhuthaifi-murattal/101.mp3"
         },
         {
-          "id": "102",
+          "id": "103",
           "title": "العصر",
-          "number": 102,
+          "number": 103,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-ali-alhuthaifi-murattal/102.mp3"
         },
         {
-          "id": "103",
+          "id": "104",
           "title": "الهمزة",
-          "number": 103,
+          "number": 104,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-ali-alhuthaifi-murattal/103.mp3"
         },
         {
-          "id": "104",
+          "id": "105",
           "title": "الفيل",
-          "number": 104,
+          "number": 105,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-ali-alhuthaifi-murattal/104.mp3"
         },
         {
-          "id": "105",
+          "id": "106",
           "title": "قريش",
-          "number": 105,
+          "number": 106,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-ali-alhuthaifi-murattal/105.mp3"
         },
         {
-          "id": "106",
+          "id": "107",
           "title": "الماعون",
-          "number": 106,
+          "number": 107,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-ali-alhuthaifi-murattal/106.mp3"
         },
         {
-          "id": "107",
+          "id": "108",
           "title": "الكوثر",
-          "number": 107,
+          "number": 108,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-ali-alhuthaifi-murattal/107.mp3"
         },
         {
-          "id": "108",
+          "id": "109",
           "title": "الكافرون",
-          "number": 108,
+          "number": 109,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-ali-alhuthaifi-murattal/108.mp3"
         },
         {
-          "id": "109",
+          "id": "110",
           "title": "النصر",
-          "number": 109,
+          "number": 110,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-ali-alhuthaifi-murattal/109.mp3"
         },
         {
-          "id": "110",
+          "id": "111",
           "title": "المسد",
-          "number": 110,
+          "number": 111,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-ali-alhuthaifi-murattal/110.mp3"
         },
         {
-          "id": "111",
+          "id": "112",
           "title": "الإخلاص",
-          "number": 111,
+          "number": 112,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-ali-alhuthaifi-murattal/111.mp3"
         },
         {
-          "id": "112",
+          "id": "113",
           "title": "الفلق",
-          "number": 112,
+          "number": 113,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-ali-alhuthaifi-murattal/112.mp3"
         },
         {
-          "id": "113",
+          "id": "114",
           "title": "الناس",
-          "number": 113,
+          "number": 114,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-ali-alhuthaifi-murattal/113.mp3"
         }
@@ -2214,190 +2228,197 @@
         },
         {
           "id": "087",
-          "title": "الغاشية",
+          "title": "الأعلى",
           "number": 87,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-abdulbasit-abdussamad-murattal/087.mp3"
         },
         {
           "id": "088",
-          "title": "الفجر",
+          "title": "الغاشية",
           "number": 88,
+          "type": "audio",
+          "streamUrl": "https://archive.org/download/quran-abdulbasit-abdussamad-murattal/087.mp3"
+        },
+        {
+          "id": "089",
+          "title": "الفجر",
+          "number": 89,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-abdulbasit-abdussamad-murattal/088.mp3"
         },
         {
-          "id": "089",
+          "id": "090",
           "title": "البلد",
-          "number": 89,
+          "number": 90,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-abdulbasit-abdussamad-murattal/089.mp3"
         },
         {
-          "id": "090",
+          "id": "091",
           "title": "الشمس",
-          "number": 90,
+          "number": 91,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-abdulbasit-abdussamad-murattal/090.mp3"
         },
         {
-          "id": "091",
+          "id": "092",
           "title": "الليل",
-          "number": 91,
+          "number": 92,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-abdulbasit-abdussamad-murattal/091.mp3"
         },
         {
-          "id": "092",
+          "id": "093",
           "title": "الضحى",
-          "number": 92,
+          "number": 93,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-abdulbasit-abdussamad-murattal/092.mp3"
         },
         {
-          "id": "093",
+          "id": "094",
           "title": "الشرح",
-          "number": 93,
+          "number": 94,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-abdulbasit-abdussamad-murattal/093.mp3"
         },
         {
-          "id": "094",
+          "id": "095",
           "title": "التين",
-          "number": 94,
+          "number": 95,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-abdulbasit-abdussamad-murattal/094.mp3"
         },
         {
-          "id": "095",
+          "id": "096",
           "title": "العلق",
-          "number": 95,
+          "number": 96,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-abdulbasit-abdussamad-murattal/095.mp3"
         },
         {
-          "id": "096",
+          "id": "097",
           "title": "القدر",
-          "number": 96,
+          "number": 97,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-abdulbasit-abdussamad-murattal/096.mp3"
         },
         {
-          "id": "097",
+          "id": "098",
           "title": "البينة",
-          "number": 97,
+          "number": 98,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-abdulbasit-abdussamad-murattal/097.mp3"
         },
         {
-          "id": "098",
+          "id": "099",
           "title": "الزلزلة",
-          "number": 98,
+          "number": 99,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-abdulbasit-abdussamad-murattal/098.mp3"
         },
         {
-          "id": "099",
+          "id": "100",
           "title": "العاديات",
-          "number": 99,
+          "number": 100,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-abdulbasit-abdussamad-murattal/099.mp3"
         },
         {
-          "id": "100",
+          "id": "101",
           "title": "القارعة",
-          "number": 100,
+          "number": 101,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-abdulbasit-abdussamad-murattal/100.mp3"
         },
         {
-          "id": "101",
+          "id": "102",
           "title": "التكاثر",
-          "number": 101,
+          "number": 102,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-abdulbasit-abdussamad-murattal/101.mp3"
         },
         {
-          "id": "102",
+          "id": "103",
           "title": "العصر",
-          "number": 102,
+          "number": 103,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-abdulbasit-abdussamad-murattal/102.mp3"
         },
         {
-          "id": "103",
+          "id": "104",
           "title": "الهمزة",
-          "number": 103,
+          "number": 104,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-abdulbasit-abdussamad-murattal/103.mp3"
         },
         {
-          "id": "104",
+          "id": "105",
           "title": "الفيل",
-          "number": 104,
+          "number": 105,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-abdulbasit-abdussamad-murattal/104.mp3"
         },
         {
-          "id": "105",
+          "id": "106",
           "title": "قريش",
-          "number": 105,
+          "number": 106,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-abdulbasit-abdussamad-murattal/105.mp3"
         },
         {
-          "id": "106",
+          "id": "107",
           "title": "الماعون",
-          "number": 106,
+          "number": 107,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-abdulbasit-abdussamad-murattal/106.mp3"
         },
         {
-          "id": "107",
+          "id": "108",
           "title": "الكوثر",
-          "number": 107,
+          "number": 108,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-abdulbasit-abdussamad-murattal/107.mp3"
         },
         {
-          "id": "108",
+          "id": "109",
           "title": "الكافرون",
-          "number": 108,
+          "number": 109,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-abdulbasit-abdussamad-murattal/108.mp3"
         },
         {
-          "id": "109",
+          "id": "110",
           "title": "النصر",
-          "number": 109,
+          "number": 110,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-abdulbasit-abdussamad-murattal/109.mp3"
         },
         {
-          "id": "110",
+          "id": "111",
           "title": "المسد",
-          "number": 110,
+          "number": 111,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-abdulbasit-abdussamad-murattal/110.mp3"
         },
         {
-          "id": "111",
+          "id": "112",
           "title": "الإخلاص",
-          "number": 111,
+          "number": 112,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-abdulbasit-abdussamad-murattal/111.mp3"
         },
         {
-          "id": "112",
+          "id": "113",
           "title": "الفلق",
-          "number": 112,
+          "number": 113,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-abdulbasit-abdussamad-murattal/112.mp3"
         },
         {
-          "id": "113",
+          "id": "114",
           "title": "الناس",
-          "number": 113,
+          "number": 114,
           "type": "audio",
           "streamUrl": "https://archive.org/download/quran-abdulbasit-abdussamad-murattal/113.mp3"
         }
