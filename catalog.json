@@ -48,6 +48,22 @@
           "url": "https://streamtg.org/stream/6b31bdc8721610f19cb081e1"
         }
       ]
+    },
+    {
+      "id": "scooby-doo-season-1",
+      "title": "سكوبي دو – الموسم الأول",
+      "type": "series",
+      "description": "الموسم الأول – الحلقة الأولى.",
+      "featured": false,
+      "trending": false,
+      "episodes": [
+        {
+          "id": "scooby-doo-s1e1",
+          "number": 1,
+          "title": "الحلقة الأولى",
+          "url": "https://streamtg.org/stream/6b31bfee721610f19cb081e2"
+        }
+      ]
     }
   ]
 }
