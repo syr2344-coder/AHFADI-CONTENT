@@ -1,0 +1,53 @@
+{
+  "sourceName": "مكتبة أحفادي",
+  "items": [
+    {
+      "id": "conan-movie-13",
+      "title": "المحقق كونان: الفيلم 13 - مطاردة الغراب",
+      "type": "movie",
+      "description": "رابط تجريبي لاختبار التشغيل.",
+      "featured": false,
+      "trending": false,
+      "episodes": [
+        {
+          "id": "conan-movie-13-link",
+          "number": 1,
+          "title": "الفيلم 13 - مطاردة الغراب",
+          "url": "https://streamtg.org/stream/6b308a686e31db4fccf17be9"
+        }
+      ]
+    },
+    {
+      "id": "conan-episode-1208",
+      "title": "المحقق كونان: الحلقة 1208 - لغز الإنسان القديم",
+      "type": "series",
+      "description": "رابط تجريبي لاختبار التشغيل.",
+      "featured": false,
+      "trending": false,
+      "episodes": [
+        {
+          "id": "conan-episode-1208-link",
+          "number": 1208,
+          "title": "الحلقة 1208 - لغز الإنسان القديم",
+          "url": "https://streamtg.org/stream/6b31243e6e31db4fccf17d2a"
+        }
+      ]
+    },
+    {
+      "id": "conan-deep-sea-treasure",
+      "title": "كنز في أعماق البحار",
+      "type": "movie",
+      "description": "رابط تجريبي؛ تصنيف العنوان يحتاج إلى تأكيد.",
+      "featured": false,
+      "trending": false,
+      "episodes": [
+        {
+          "id": "conan-deep-sea-treasure-link",
+          "number": 1,
+          "title": "كنز في أعماق البحار",
+          "url": "https://streamtg.org/stream/6b31bdc8721610f19cb081e1"
+        }
+      ]
+    }
+  ]
+}
