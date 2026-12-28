@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "id": "movies",
+  "title": "الأفلام",
+  "type": "movie",
+  "items": []
+}
