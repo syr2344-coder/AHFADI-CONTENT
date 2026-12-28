@@ -3,5 +3,19 @@
   "id": "scooby-doo",
   "title": "سكوبي دو",
   "type": "cartoon",
-  "items": []
+  "items": [
+    {
+      "id": "scooby-doo-s1-e1",
+      "title": "سكوبي دو – الموسم الأول",
+      "type": "cartoon",
+      "episodes": [
+        {
+          "id": "s1-e1",
+          "number": 1,
+          "title": "الموسم الأول – الحلقة الأولى",
+          "url": "https://streamtg.org/stream/6b31bfee721610f19cb081e2"
+        }
+      ]
+    }
+  ]
 }
