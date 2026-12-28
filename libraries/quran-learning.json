@@ -3,23 +3,32 @@
   "id": "quran-learning",
   "title": "تعليم القرآن الكريم",
   "type": "quran",
-  "description": "مكتبة فيديوهات تعليمية موثوقة. أضيفت مادة تعريفية رسمية أولاً، وتُضاف الدروس التعليمية بعد التحقق من مصدرها وروابطها.",
+  "description": "مكتبة فيديوهات تعليمية مرتبة في مجموعات ودروس. لا تُضاف إلا الفيديوهات التي تم التحقق من عنوانها ومصدرها ورابطها.",
   "source": "مقرأة الحرمين الشريفين",
   "sourceUrl": "https://maqraa.prh.gov.sa/ar",
   "items": [
     {
-      "id": "maqraa-intro",
-      "title": "التعريف بمقرأة الحرمين الشريفين",
+      "id": "maqraa-guides",
+      "title": "مقرأة الحرمين الشريفين",
       "type": "quran",
       "poster": "https://img.youtube.com/vi/SEOKFxONcjQ/hqdefault.jpg",
-      "description": "فيديو تعريفي رسمي بمشروع مقرأة الحرمين الشريفين لتعليم القرآن عن بُعد.",
+      "description": "مواد مرئية رسمية للتعريف بالمقرأة وطريقة استخدامها. هذه مواد إرشادية وليست دروساً في التلاوة أو التجويد.",
       "episodes": [
         {
           "id": "maqraa-intro-video",
           "number": 1,
-          "title": "الفيديو التعريفي",
+          "title": "التعريف بمقرأة الحرمين الشريفين",
           "url": "https://www.youtube.com/watch?v=SEOKFxONcjQ",
-          "thumbnail": "https://img.youtube.com/vi/SEOKFxONcjQ/hqdefault.jpg"
+          "thumbnail": "https://img.youtube.com/vi/SEOKFxONcjQ/hqdefault.jpg",
+          "source": "قناة مقرأة الحرمين على يوتيوب"
+        },
+        {
+          "id": "maqraa-registration-guide",
+          "number": 2,
+          "title": "شرح طريقة التسجيل في مقرأة الحرمين الشريفين",
+          "url": "https://www.youtube.com/watch?v=Qxi7OFIvQyI",
+          "thumbnail": "https://img.youtube.com/vi/Qxi7OFIvQyI/hqdefault.jpg",
+          "source": "قناة مقرأة الحرمين على يوتيوب"
         }
       ]
     }
