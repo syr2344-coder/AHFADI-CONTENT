@@ -21,12 +21,6 @@
       "path": "libraries/quran.json"
     },
     {
-      "id": "quran-learning",
-      "title": "تعليم القرآن الكريم",
-      "type": "quran",
-      "path": "libraries/quran-learning.json"
-    },
-    {
       "id": "channels",
       "title": "القنوات الفضائية",
       "type": "channels",
