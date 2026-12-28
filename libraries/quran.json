@@ -3235,6 +3235,813 @@
           "streamUrl": "https://cdn.mp3quran.net/audio/islam-sobhi/r1/114.mp3"
         }
       ]
+    },
+    {
+      "id": "raad-al-kurdi",
+      "name": "رعد الكردي",
+      "riwaya": "حفص عن عاصم – مرتل",
+      "source": "MP3Quran",
+      "sourceUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/",
+      "items": [
+        {
+          "id": "001",
+          "title": "الفاتحة",
+          "number": 1,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/001.mp3"
+        },
+        {
+          "id": "002",
+          "title": "البقرة",
+          "number": 2,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/002.mp3"
+        },
+        {
+          "id": "003",
+          "title": "آل عمران",
+          "number": 3,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/003.mp3"
+        },
+        {
+          "id": "004",
+          "title": "النساء",
+          "number": 4,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/004.mp3"
+        },
+        {
+          "id": "005",
+          "title": "المائدة",
+          "number": 5,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/005.mp3"
+        },
+        {
+          "id": "006",
+          "title": "الأنعام",
+          "number": 6,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/006.mp3"
+        },
+        {
+          "id": "007",
+          "title": "الأعراف",
+          "number": 7,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/007.mp3"
+        },
+        {
+          "id": "008",
+          "title": "الأنفال",
+          "number": 8,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/008.mp3"
+        },
+        {
+          "id": "009",
+          "title": "التوبة",
+          "number": 9,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/009.mp3"
+        },
+        {
+          "id": "010",
+          "title": "يونس",
+          "number": 10,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/010.mp3"
+        },
+        {
+          "id": "011",
+          "title": "هود",
+          "number": 11,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/011.mp3"
+        },
+        {
+          "id": "012",
+          "title": "يوسف",
+          "number": 12,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/012.mp3"
+        },
+        {
+          "id": "013",
+          "title": "الرعد",
+          "number": 13,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/013.mp3"
+        },
+        {
+          "id": "014",
+          "title": "إبراهيم",
+          "number": 14,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/014.mp3"
+        },
+        {
+          "id": "015",
+          "title": "الحجر",
+          "number": 15,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/015.mp3"
+        },
+        {
+          "id": "016",
+          "title": "النحل",
+          "number": 16,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/016.mp3"
+        },
+        {
+          "id": "017",
+          "title": "الإسراء",
+          "number": 17,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/017.mp3"
+        },
+        {
+          "id": "018",
+          "title": "الكهف",
+          "number": 18,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/018.mp3"
+        },
+        {
+          "id": "019",
+          "title": "مريم",
+          "number": 19,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/019.mp3"
+        },
+        {
+          "id": "020",
+          "title": "طه",
+          "number": 20,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/020.mp3"
+        },
+        {
+          "id": "021",
+          "title": "الأنبياء",
+          "number": 21,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/021.mp3"
+        },
+        {
+          "id": "022",
+          "title": "الحج",
+          "number": 22,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/022.mp3"
+        },
+        {
+          "id": "023",
+          "title": "المؤمنون",
+          "number": 23,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/023.mp3"
+        },
+        {
+          "id": "024",
+          "title": "النور",
+          "number": 24,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/024.mp3"
+        },
+        {
+          "id": "025",
+          "title": "الفرقان",
+          "number": 25,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/025.mp3"
+        },
+        {
+          "id": "026",
+          "title": "الشعراء",
+          "number": 26,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/026.mp3"
+        },
+        {
+          "id": "027",
+          "title": "النمل",
+          "number": 27,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/027.mp3"
+        },
+        {
+          "id": "028",
+          "title": "القصص",
+          "number": 28,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/028.mp3"
+        },
+        {
+          "id": "029",
+          "title": "العنكبوت",
+          "number": 29,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/029.mp3"
+        },
+        {
+          "id": "030",
+          "title": "الروم",
+          "number": 30,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/030.mp3"
+        },
+        {
+          "id": "031",
+          "title": "لقمان",
+          "number": 31,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/031.mp3"
+        },
+        {
+          "id": "032",
+          "title": "السجدة",
+          "number": 32,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/032.mp3"
+        },
+        {
+          "id": "033",
+          "title": "الأحزاب",
+          "number": 33,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/033.mp3"
+        },
+        {
+          "id": "034",
+          "title": "سبأ",
+          "number": 34,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/034.mp3"
+        },
+        {
+          "id": "035",
+          "title": "فاطر",
+          "number": 35,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/035.mp3"
+        },
+        {
+          "id": "036",
+          "title": "يس",
+          "number": 36,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/036.mp3"
+        },
+        {
+          "id": "037",
+          "title": "الصافات",
+          "number": 37,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/037.mp3"
+        },
+        {
+          "id": "038",
+          "title": "ص",
+          "number": 38,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/038.mp3"
+        },
+        {
+          "id": "039",
+          "title": "الزمر",
+          "number": 39,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/039.mp3"
+        },
+        {
+          "id": "040",
+          "title": "غافر",
+          "number": 40,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/040.mp3"
+        },
+        {
+          "id": "041",
+          "title": "فصلت",
+          "number": 41,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/041.mp3"
+        },
+        {
+          "id": "042",
+          "title": "الشورى",
+          "number": 42,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/042.mp3"
+        },
+        {
+          "id": "043",
+          "title": "الزخرف",
+          "number": 43,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/043.mp3"
+        },
+        {
+          "id": "044",
+          "title": "الدخان",
+          "number": 44,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/044.mp3"
+        },
+        {
+          "id": "045",
+          "title": "الجاثية",
+          "number": 45,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/045.mp3"
+        },
+        {
+          "id": "046",
+          "title": "الأحقاف",
+          "number": 46,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/046.mp3"
+        },
+        {
+          "id": "047",
+          "title": "محمد",
+          "number": 47,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/047.mp3"
+        },
+        {
+          "id": "048",
+          "title": "الفتح",
+          "number": 48,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/048.mp3"
+        },
+        {
+          "id": "049",
+          "title": "الحجرات",
+          "number": 49,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/049.mp3"
+        },
+        {
+          "id": "050",
+          "title": "ق",
+          "number": 50,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/050.mp3"
+        },
+        {
+          "id": "051",
+          "title": "الذاريات",
+          "number": 51,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/051.mp3"
+        },
+        {
+          "id": "052",
+          "title": "الطور",
+          "number": 52,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/052.mp3"
+        },
+        {
+          "id": "053",
+          "title": "النجم",
+          "number": 53,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/053.mp3"
+        },
+        {
+          "id": "054",
+          "title": "القمر",
+          "number": 54,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/054.mp3"
+        },
+        {
+          "id": "055",
+          "title": "الرحمن",
+          "number": 55,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/055.mp3"
+        },
+        {
+          "id": "056",
+          "title": "الواقعة",
+          "number": 56,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/056.mp3"
+        },
+        {
+          "id": "057",
+          "title": "الحديد",
+          "number": 57,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/057.mp3"
+        },
+        {
+          "id": "058",
+          "title": "المجادلة",
+          "number": 58,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/058.mp3"
+        },
+        {
+          "id": "059",
+          "title": "الحشر",
+          "number": 59,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/059.mp3"
+        },
+        {
+          "id": "060",
+          "title": "الممتحنة",
+          "number": 60,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/060.mp3"
+        },
+        {
+          "id": "061",
+          "title": "الصف",
+          "number": 61,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/061.mp3"
+        },
+        {
+          "id": "062",
+          "title": "الجمعة",
+          "number": 62,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/062.mp3"
+        },
+        {
+          "id": "063",
+          "title": "المنافقون",
+          "number": 63,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/063.mp3"
+        },
+        {
+          "id": "064",
+          "title": "التغابن",
+          "number": 64,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/064.mp3"
+        },
+        {
+          "id": "065",
+          "title": "الطلاق",
+          "number": 65,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/065.mp3"
+        },
+        {
+          "id": "066",
+          "title": "التحريم",
+          "number": 66,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/066.mp3"
+        },
+        {
+          "id": "067",
+          "title": "الملك",
+          "number": 67,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/067.mp3"
+        },
+        {
+          "id": "068",
+          "title": "القلم",
+          "number": 68,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/068.mp3"
+        },
+        {
+          "id": "069",
+          "title": "الحاقة",
+          "number": 69,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/069.mp3"
+        },
+        {
+          "id": "070",
+          "title": "المعارج",
+          "number": 70,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/070.mp3"
+        },
+        {
+          "id": "071",
+          "title": "نوح",
+          "number": 71,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/071.mp3"
+        },
+        {
+          "id": "072",
+          "title": "الجن",
+          "number": 72,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/072.mp3"
+        },
+        {
+          "id": "073",
+          "title": "المزمل",
+          "number": 73,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/073.mp3"
+        },
+        {
+          "id": "074",
+          "title": "المدثر",
+          "number": 74,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/074.mp3"
+        },
+        {
+          "id": "075",
+          "title": "القيامة",
+          "number": 75,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/075.mp3"
+        },
+        {
+          "id": "076",
+          "title": "الإنسان",
+          "number": 76,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/076.mp3"
+        },
+        {
+          "id": "077",
+          "title": "المرسلات",
+          "number": 77,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/077.mp3"
+        },
+        {
+          "id": "078",
+          "title": "النبأ",
+          "number": 78,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/078.mp3"
+        },
+        {
+          "id": "079",
+          "title": "النازعات",
+          "number": 79,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/079.mp3"
+        },
+        {
+          "id": "080",
+          "title": "عبس",
+          "number": 80,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/080.mp3"
+        },
+        {
+          "id": "081",
+          "title": "التكوير",
+          "number": 81,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/081.mp3"
+        },
+        {
+          "id": "082",
+          "title": "الانفطار",
+          "number": 82,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/082.mp3"
+        },
+        {
+          "id": "083",
+          "title": "المطففين",
+          "number": 83,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/083.mp3"
+        },
+        {
+          "id": "084",
+          "title": "الانشقاق",
+          "number": 84,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/084.mp3"
+        },
+        {
+          "id": "085",
+          "title": "البروج",
+          "number": 85,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/085.mp3"
+        },
+        {
+          "id": "086",
+          "title": "الطارق",
+          "number": 86,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/086.mp3"
+        },
+        {
+          "id": "087",
+          "title": "الأعلى",
+          "number": 87,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/087.mp3"
+        },
+        {
+          "id": "088",
+          "title": "الغاشية",
+          "number": 88,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/088.mp3"
+        },
+        {
+          "id": "089",
+          "title": "الفجر",
+          "number": 89,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/089.mp3"
+        },
+        {
+          "id": "090",
+          "title": "البلد",
+          "number": 90,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/090.mp3"
+        },
+        {
+          "id": "091",
+          "title": "الشمس",
+          "number": 91,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/091.mp3"
+        },
+        {
+          "id": "092",
+          "title": "الليل",
+          "number": 92,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/092.mp3"
+        },
+        {
+          "id": "093",
+          "title": "الضحى",
+          "number": 93,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/093.mp3"
+        },
+        {
+          "id": "094",
+          "title": "الشرح",
+          "number": 94,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/094.mp3"
+        },
+        {
+          "id": "095",
+          "title": "التين",
+          "number": 95,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/095.mp3"
+        },
+        {
+          "id": "096",
+          "title": "العلق",
+          "number": 96,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/096.mp3"
+        },
+        {
+          "id": "097",
+          "title": "القدر",
+          "number": 97,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/097.mp3"
+        },
+        {
+          "id": "098",
+          "title": "البينة",
+          "number": 98,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/098.mp3"
+        },
+        {
+          "id": "099",
+          "title": "الزلزلة",
+          "number": 99,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/099.mp3"
+        },
+        {
+          "id": "100",
+          "title": "العاديات",
+          "number": 100,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/100.mp3"
+        },
+        {
+          "id": "101",
+          "title": "القارعة",
+          "number": 101,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/101.mp3"
+        },
+        {
+          "id": "102",
+          "title": "التكاثر",
+          "number": 102,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/102.mp3"
+        },
+        {
+          "id": "103",
+          "title": "العصر",
+          "number": 103,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/103.mp3"
+        },
+        {
+          "id": "104",
+          "title": "الهمزة",
+          "number": 104,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/104.mp3"
+        },
+        {
+          "id": "105",
+          "title": "الفيل",
+          "number": 105,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/105.mp3"
+        },
+        {
+          "id": "106",
+          "title": "قريش",
+          "number": 106,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/106.mp3"
+        },
+        {
+          "id": "107",
+          "title": "الماعون",
+          "number": 107,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/107.mp3"
+        },
+        {
+          "id": "108",
+          "title": "الكوثر",
+          "number": 108,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/108.mp3"
+        },
+        {
+          "id": "109",
+          "title": "الكافرون",
+          "number": 109,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/109.mp3"
+        },
+        {
+          "id": "110",
+          "title": "النصر",
+          "number": 110,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/110.mp3"
+        },
+        {
+          "id": "111",
+          "title": "المسد",
+          "number": 111,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/111.mp3"
+        },
+        {
+          "id": "112",
+          "title": "الإخلاص",
+          "number": 112,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/112.mp3"
+        },
+        {
+          "id": "113",
+          "title": "الفلق",
+          "number": 113,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/113.mp3"
+        },
+        {
+          "id": "114",
+          "title": "الناس",
+          "number": 114,
+          "type": "audio",
+          "streamUrl": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/114.mp3"
+        }
+      ]
     }
   ]
 }
