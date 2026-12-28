@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "sourceName": "مكتبة أحفادي",
+  "libraries": [
+    {
+      "id": "conan",
+      "title": "المحقق كونان",
+      "type": "anime",
+      "path": "libraries/conan.json"
+    },
+    {
+      "id": "scooby-doo",
+      "title": "سكوبي دو",
+      "type": "cartoon",
+      "path": "libraries/scooby-doo.json"
+    },
+    {
+      "id": "quran",
+      "title": "القرآن الكريم",
+      "type": "quran",
+      "path": "libraries/quran.json"
+    },
+    {
+      "id": "channels",
+      "title": "القنوات الفضائية",
+      "type": "channels",
+      "path": "libraries/channels.json"
+    },
+    {
+      "id": "movies",
+      "title": "الأفلام",
+      "type": "movie",
+      "path": "libraries/movies.json"
+    },
+    {
+      "id": "series",
+      "title": "المسلسلات",
+      "type": "series",
+      "path": "libraries/series.json"
+    },
+    {
+      "id": "anime",
+      "title": "الأنمي",
+      "type": "anime",
+      "path": "libraries/anime.json"
+    }
+  ]
+}
