@@ -3,5 +3,45 @@
   "id": "conan",
   "title": "المحقق كونان",
   "type": "anime",
-  "items": []
+  "items": [
+    {
+      "id": "conan-movie-13",
+      "title": "المحقق كونان – الفيلم 13",
+      "type": "anime",
+      "episodes": [
+        {
+          "id": "movie-13",
+          "number": 13,
+          "title": "الفيلم الثالث عشر",
+          "url": "https://streamtg.org/stream/6b308a686e31db4fccf17be9"
+        }
+      ]
+    },
+    {
+      "id": "conan-episode-1208",
+      "title": "المحقق كونان – الحلقة 1208",
+      "type": "anime",
+      "episodes": [
+        {
+          "id": "episode-1208",
+          "number": 1208,
+          "title": "الحلقة 1208",
+          "url": "https://streamtg.org/stream/6b31243e6e31db4fccf17d2a"
+        }
+      ]
+    },
+    {
+      "id": "conan-treasure-deep-sea",
+      "title": "المحقق كونان – كنز أعماق البحر",
+      "type": "anime",
+      "episodes": [
+        {
+          "id": "treasure-deep-sea",
+          "number": 1,
+          "title": "كنز أعماق البحر",
+          "url": "https://streamtg.org/stream/6b31bdc8721610f19cb081e1"
+        }
+      ]
+    }
+  ]
 }
