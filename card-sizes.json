@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "description": "Remote card widths in pixels. These are final rendered widths.",
+  "phone": {
+    "movie": 136,
+    "series": 136,
+    "anime": 136,
+    "cartoon": 136,
+    "quran": 136,
+    "channel": 136,
+    "latest": 136,
+    "continue": 136
+  },
+  "tv": {
+    "movie": 156,
+    "series": 120,
+    "anime": 156,
+    "cartoon": 156,
+    "quran": 156,
+    "channel": 156,
+    "latest": 156,
+    "continue": 156
+  }
+}
