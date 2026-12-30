@@ -3,5 +3,31 @@
   "id": "series",
   "title": "المسلسلات",
   "type": "series",
-  "items": []
+  "items": [
+    {
+      "id": "hayat-la-tunsa",
+      "title": "حكايات لا تنسى",
+      "type": "cartoon",
+      "streamUrl": "https://streamtg.org/stream/6b345bf2721610f19cb08636"
+    },
+    {
+      "id": "captain-majid-part-5",
+      "title": "كابتن ماجد – الجزء الخامس",
+      "type": "cartoon",
+      "streamUrl": "https://streamtg.org/stream/6b345bb4721610f19cb08635"
+    },
+    {
+      "id": "mughamarat-sinan-episode-99",
+      "title": "مغامرات سنان – الحلقة 99",
+      "type": "cartoon",
+      "episodes": [
+        {
+          "id": "sinan-episode-99",
+          "number": 99,
+          "title": "الحلقة 99",
+          "url": "https://streamtg.org/stream/6b3459f7721610f19cb08634"
+        }
+      ]
+    }
+  ]
 }
